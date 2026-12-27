@@ -1,6 +1,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
+// Final entry text; preserve it exactly.
 const sentence = "I'm out for New Year's Day and back on January 4 — this auto-reply is the only version of me working today, and unlike the 'new me' I ordered at midnight, it actually showed up.";
 
 function validateEntry(text: string): void {
